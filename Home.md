@@ -15,6 +15,8 @@ Here is my text
 
 ### How to create a written documentation
 
+![nature-3082832_960_720](https://github.com/YuliiaEp/Portfolio/assets/142140614/0677c7a0-6a34-4b13-bd8e-4892c2f7e51b)
+
 
 <div align="left">
              <a href="https://music.youtube.com/watch?v=1cqnZQD6R5g">
