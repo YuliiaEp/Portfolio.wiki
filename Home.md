@@ -18,6 +18,7 @@ Here is my text
 
 ![nature-3082832_960_720](https://github.com/YuliiaEp/Portfolio/assets/142140614/0677c7a0-6a34-4b13-bd8e-4892c2f7e51b)
 
+![An image](https://github.com/YuliiaEp/Portfolio/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jfif)
 
 <div align="left">
              <a href="https://music.youtube.com/watch?v=1cqnZQD6R5g">
