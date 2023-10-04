@@ -1,9 +1,9 @@
 Calculator is an application on phone mobiles which helps to sum, deduct, multiply and divide numbers.
 
-#### 1. How to sum numbers
-#### 2. How to deduct numbers.
-#### 3. How to multiply numbers.
-#### 4. How to divide numbers.
+#### 1. [How to sum numbers](#How-to-sum-numbers)
+#### 2. [How to deduct numbers](#How-to-deduct-numbers)
+#### 3. [How to multiply numbers](#How-to-multiply-numbers)
+#### 4. [How to divide numbers](#How-to-divide-numbers)
 
 #### How to sum numbers
 To sum numbers:
