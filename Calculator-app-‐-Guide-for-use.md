@@ -28,7 +28,7 @@ To multiply numbers:
 - press sign '*'
 - enter the second number (for example, 8)
 - press the '=' sign (the result will appear)
-
+https://github.com/YuliiaEp/Portfolio/blob/main/1696422844121.jpg
 #### How to divide numbers
 To divide numbers:
 - click on the application icon
