@@ -12,7 +12,7 @@ To sum numbers:
 - press the '+' sign
 - enter the second number (for example, 52)
 - press the '=' sign (the result will appear)
-
+![](https://github.com/YuliiaEp/Portfolio/blob/main/imgonline-com-ua-Resize-Eo830LuBBJaceoNM.jpg)
 #### How to deduct numbers
 To deduct numbers:
 - click on the application icon
@@ -20,7 +20,7 @@ To deduct numbers:
 - press sign '-'
 - enter the second number (for example, 27)
 - press the '=' sign (the result will appear)
-
+![](https://github.com/YuliiaEp/Portfolio/blob/main/imgonline-com-ua-Resize-QC7oMsGckWbup8.jpg)
 #### How to multiply numbers
 To multiply numbers:
 - click on the application icon
@@ -28,7 +28,7 @@ To multiply numbers:
 - press sign '*'
 - enter the second number (for example, 8)
 - press the '=' sign (the result will appear)
-https://github.com/YuliiaEp/Portfolio/blob/main/1696422844121.jpg
+![](https://github.com/YuliiaEp/Portfolio/blob/main/imgonline-com-ua-Resize-2YxmDEaWwK1EX41.jpg)
 #### How to divide numbers
 To divide numbers:
 - click on the application icon
@@ -36,3 +36,4 @@ To divide numbers:
 - press sign '/'
 - enter the second number (for example, 4)
 - press the '=' sign (the result will appear)
+![](https://github.com/YuliiaEp/Portfolio/blob/main/imgonline-com-ua-Resize-JqunGvFAuH.jpg)
